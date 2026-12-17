@@ -4,4 +4,4 @@
 How to download?
   - 
 WINDOWS: You need to download only the "ytclip.exe" file, and just run it.
-MacOS: [...]
+MacOS: coming soon...
